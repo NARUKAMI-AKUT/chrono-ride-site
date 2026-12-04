@@ -56,7 +56,7 @@
   <header>
     <div class="app-name">Chrono Ride</div>
     <h1>プライバシーポリシー / 免責事項</h1>
-    <p class="updated">最終更新: 2026年5月18日</p>
+    <p class="updated">最終更新: 2026年12月4日</p>
   </header>
 
   <section>
@@ -73,13 +73,18 @@
       <tbody>
         <tr>
           <td>位置情報（GPS）</td>
-          <td>スピード・距離・高度のリアルタイム表示</td>
+          <td>スピード・距離・高度のリアルタイム表示、ライドの記録</td>
           <td>高度取得時のみ（国土地理院）</td>
         </tr>
         <tr>
-          <td>加速度センサーデータ</td>
-          <td>傾斜角のリアルタイム表示</td>
+          <td>加速度・ジャイロ・気圧センサーのデータ</td>
+          <td>傾斜角のリアルタイム表示（開発者向けの記録機能をオンにしたときは、ライドの記録として保存）</td>
           <td>なし（端末内のみ）</td>
+        </tr>
+        <tr>
+          <td>ライドの記録（日時・距離・速度・高度・走行中の位置など）</td>
+          <td>ログ画面での表示、グラフ・共有画像の作成</td>
+          <td>なし（端末内のみ。ご自身で書き出し・共有した場合を除く）</td>
         </tr>
         <tr>
           <td>アプリ設定</td>
@@ -92,8 +97,8 @@
           <td>あり（Google）</td>
         </tr>
         <tr>
-          <td>匿名利用統計</td>
-          <td>機能改善のための利用状況把握（Firebase Analytics）</td>
+          <td>利用統計（アプリインスタンス ID・利用状況）</td>
+          <td>機能改善のための利用状況の把握、広告の効果測定（Firebase Analytics）</td>
           <td>あり（Google）</td>
         </tr>
         <tr>
@@ -111,7 +116,7 @@
     <p>本アプリは以下の Google サービスを利用しています。各サービスの個人情報取り扱いについては、Google のプライバシーポリシーをご確認ください。</p>
     <ul>
       <li><strong>Firebase Crashlytics</strong> — クラッシュレポート収集</li>
-      <li><strong>Firebase Analytics</strong> — 匿名の利用統計</li>
+      <li><strong>Firebase Analytics</strong> — 利用統計（Google 広告にリンクしています。4章・5章）</li>
       <li><strong>Google AdMob</strong> — 広告配信（非プレミアムユーザー）</li>
       <li><strong>国土地理院 標高API</strong> — 高度タイル使用時、精度向上のために緯度・経度を送信します（個人識別情報は含まれません）</li>
     </ul>
@@ -120,29 +125,60 @@
   </section>
 
   <section>
-    <h2>4. 位置情報の取り扱い</h2>
-    <p>本アプリは、スピード・距離・高度を表示するためにデバイスの位置情報（GPS）を使用します。高度タイルを使用する場合、精度向上のために現在地の緯度・経度を国土地理院の標高APIに送信することがあります。送信されるのは座標情報のみであり、個人を特定できる情報は含まれません。ネットワーク接続がない場合は端末のGPSから高度を取得します。アプリを閉じると位置情報の取得は停止します。</p>
+    <h2>4. 欧州経済領域（EEA）・英国・スイスにお住まいの方へ</h2>
+    <p>これらの地域のお客様には、初回起動時に Google の同意管理（User Messaging Platform）による同意の画面を表示します。次の処理は、お客様の同意に基づいて行います（GDPR 第6条第1項(a)）。</p>
+    <ul>
+      <li>端末への情報の保存と読み取り（広告識別子・アナリティクスのアプリインスタンス ID）</li>
+      <li>パーソナライズ広告の配信と、広告の効果測定（Google AdMob）</li>
+      <li>利用統計の収集（Firebase Analytics）と、そのデータの Google 広告との共有</li>
+    </ul>
+    <p>本アプリの Firebase Analytics は、開発者の Google 広告アカウントにリンクしています。同意いただいた場合、利用状況（IP アドレスを含む）が Google 広告の効果測定と広告のパーソナライズに使われることがあります。同意いただけない場合も本アプリはご利用いただけます。その場合、パーソナライズされない広告か制限付きの広告を表示し（広告が表示されないこともあります）、アナリティクスは Cookie や識別子を使わない形でのみ動作します。</p>
+    <p>クラッシュ情報（Firebase Crashlytics）は、不具合を直してアプリを安全に動かすための正当な利益に基づいて収集します（GDPR 第6条第1項(f)）。</p>
+    <p><strong>同意の変更・撤回:</strong> アプリの「設定」→「プライバシーの設定」から、いつでも変更・撤回できます。</p>
+    <p><strong>お客様の権利:</strong> ご自身のデータへのアクセス、訂正、消去、処理の制限、異議申し立て、データポータビリティ、同意の撤回、お住まいの国の監督機関への苦情申し立ての権利があります。本アプリは氏名やメールアドレスなどを持たないため、開発者の手元でお客様を特定できる情報はありません。Google が処理するデータについては、下記の連絡先または Google のプライバシーポリシーに記載の方法でご依頼ください。</p>
+    <p>データは Google のサーバー（欧州経済領域の外を含む）で処理されることがあります。</p>
   </section>
 
   <section>
-    <h2>5. 免責事項</h2>
+    <h2>5. 米国の州（カリフォルニア州など）にお住まいの方へ</h2>
+    <p>本アプリは、個人情報を金銭と引き換えに販売していません。ただし、広告の配信と効果測定のために、次の情報を Google と共有しています。これはカリフォルニア州消費者プライバシー法（CCPA／CPRA）など一部の州の法律で、個人情報の「販売」または「共有」（クロスコンテキスト行動広告）にあたる場合があります。</p>
+    <ul>
+      <li>識別子（広告識別子、アナリティクスのアプリインスタンス ID）</li>
+      <li>インターネットその他のネットワーク上の活動（アプリの利用状況）</li>
+      <li>おおよその位置（IP アドレスから推定されるもの）</li>
+    </ul>
+    <p><strong>オプトアウト:</strong> アプリの「設定」→「プライバシーの設定」から、個人情報の販売・共有をしないよう選べます。選んだ後はパーソナライズされない広告を表示し、アナリティクスのデータを広告のパーソナライズに使いません。権利を行使されたことを理由に、サービスで不利益な扱いをすることはありません。</p>
+    <p>走行中の位置情報（GPS）は販売・共有しません（国土地理院への送信は高度の取得のためだけです。6章）。</p>
+  </section>
+
+  <section>
+    <h2>6. 位置情報の取り扱い</h2>
+    <p>本アプリは、スピード・距離・高度を表示し、ライドを記録するために、デバイスの位置情報（GPS）を使用します。</p>
+    <p><strong>バックグラウンドでは使用しません:</strong> 本アプリが位置情報を使うのは、本アプリが画面に表示されている間だけです。バックグラウンドでの位置情報へのアクセス権限（「常に許可」）は求めません。ホーム画面に戻る・他のアプリに切り替えるなどして本アプリが表示されていない間は、ライドの記録を止め、本アプリに戻ると再開します。アプリを閉じると位置情報の取得は停止します。</p>
+    <p><strong>国土地理院への送信:</strong> 使用中（走行中や高度を表示している間など）は、高度の精度向上のために現在地の緯度・経度を国土地理院の標高APIに送信することがあります。送信されるのは座標情報のみであり、個人を特定できる情報は含まれません。ネットワーク接続がない場合は端末のGPSから高度を取得します。</p>
+    <p><strong>端末内への保存:</strong> ライドの記録として、走行中の位置情報を一定間隔で端末内に保存します。保存した位置情報は端末内にのみ保持し、開発者や第三者のサーバーに送信することはありません。ログ画面でライドを削除すると、そのライドの位置情報も削除されます。本アプリをアンインストールすると、端末内のすべての記録が削除されます。</p>
+    <p><strong>書き出しと共有:</strong> ご自身の操作で、ライドの記録を CSV ファイルや画像として保存・共有できます。詳細画面の CSV には走行中の緯度・経度が含まれます。共有画像には地図や緯度・経度は含まれません。保存・共有したファイルの扱いは、保存先や共有先のサービスの取り扱いに従います。</p>
+  </section>
+
+  <section>
+    <h2>7. 免責事項</h2>
     <p>本アプリが表示するスピード・距離・傾斜・高度等の数値は GPS およびセンサーによる推定値であり、精度を保証するものではありません。</p>
     <p>本アプリの使用中に生じた事故・怪我・財物の損害・その他いかなる損害についても、開発者は一切の責任を負いません。自転車・電動バイク等の乗車中は、安全に十分注意したうえで本アプリをご利用ください。走行中のスマートフォン操作は法律で規制されている場合があります。</p>
     <p>本アプリは現状有姿（as-is）で提供されます。動作の継続性・正確性・特定目的への適合性について、明示・黙示を問わず一切保証しません。</p>
   </section>
 
   <section>
-    <h2>6. 子どものプライバシー</h2>
+    <h2>8. 子どものプライバシー</h2>
     <p>本アプリは13歳未満のお子様を対象としていません。意図せず13歳未満の方の情報を収集していた場合は、下記の連絡先までお知らせください。</p>
   </section>
 
   <section>
-    <h2>7. ポリシーの変更</h2>
+    <h2>9. ポリシーの変更</h2>
     <p>本ポリシーは予告なく変更される場合があります。変更後のポリシーはこのページに掲載し、最終更新日を更新します。</p>
   </section>
 
   <section>
-    <h2>8. お問い合わせ</h2>
+    <h2>10. お問い合わせ</h2>
     <p>プライバシーに関するご質問は下記までご連絡ください。</p>
     <p><a href="mailto:narukami.dev@gmail.com">narukami.dev@gmail.com</a></p>
   </section>
@@ -153,7 +189,7 @@
   <!-- ── English ── -->
   <section>
     <h2>Privacy Policy &amp; Disclaimer</h2>
-    <p>Last updated: May 18, 2026</p>
+    <p>Last updated: December 4, 2026</p>
   </section>
 
   <section>
@@ -170,13 +206,18 @@
       <tbody>
         <tr>
           <td>Location (GPS)</td>
-          <td>Real-time speed, distance, and altitude display</td>
+          <td>Real-time speed, distance, and altitude display; ride records</td>
           <td>Altitude only (GSI Japan)</td>
         </tr>
         <tr>
-          <td>Accelerometer data</td>
-          <td>Real-time slope display</td>
+          <td>Accelerometer, gyroscope, and barometer data</td>
+          <td>Real-time slope display (saved as part of the ride record only when the developer recording option is turned on)</td>
           <td>No (on-device only)</td>
+        </tr>
+        <tr>
+          <td>Ride records (date, distance, speed, altitude, location during the ride, etc.)</td>
+          <td>Log screen, charts, and share images</td>
+          <td>No (on-device only, unless you export or share them yourself)</td>
         </tr>
         <tr>
           <td>App settings</td>
@@ -189,8 +230,8 @@
           <td>Yes (Google)</td>
         </tr>
         <tr>
-          <td>Anonymous usage stats</td>
-          <td>Feature improvement (Firebase Analytics)</td>
+          <td>Usage statistics (app instance ID, app usage)</td>
+          <td>Feature improvement and ad measurement (Firebase Analytics)</td>
           <td>Yes (Google)</td>
         </tr>
         <tr>
@@ -208,7 +249,7 @@
     <p>The app uses the following Google services. Please refer to Google's Privacy Policy for details on how they handle data.</p>
     <ul>
       <li><strong>Firebase Crashlytics</strong> — crash report collection</li>
-      <li><strong>Firebase Analytics</strong> — anonymous usage statistics</li>
+      <li><strong>Firebase Analytics</strong> — usage statistics (linked to Google Ads; see sections 4 and 5)</li>
       <li><strong>Google AdMob</strong> — ad delivery (non-premium users)</li>
       <li><strong>GSI (Geospatial Information Authority of Japan) Elevation API</strong> — latitude/longitude sent to improve altitude accuracy (no personal data included)</li>
     </ul>
@@ -217,29 +258,60 @@
   </section>
 
   <section>
-    <h2>4. Location Data</h2>
-    <p>The app accesses device GPS to display speed, distance, and altitude. When the altitude tile is active, the current latitude and longitude are sent to the GSI Elevation API to improve accuracy. Only coordinate data is transmitted; no personally identifiable information is included. If no network connection is available, altitude is derived from the device's GPS sensor. Location access stops when the app is closed.</p>
+    <h2>4. Users in the European Economic Area (EEA), the UK and Switzerland</h2>
+    <p>If you are in these regions, the app shows a consent message from Google's User Messaging Platform on first launch. The following processing is based on your consent (GDPR Art. 6(1)(a)):</p>
+    <ul>
+      <li>Storing and accessing information on your device (advertising ID, analytics app instance ID)</li>
+      <li>Personalized ads and ad measurement (Google AdMob)</li>
+      <li>Collecting usage statistics (Firebase Analytics) and sharing that data with Google Ads</li>
+    </ul>
+    <p>The app's Firebase Analytics is linked to the developer's Google Ads account. If you consent, usage data (including your IP address) may be used by Google Ads for ad measurement and ad personalization. You can use the app without consenting; in that case the app shows non-personalized or limited ads (or no ads) and analytics runs only without cookies or identifiers.</p>
+    <p>Crash reports (Firebase Crashlytics) are collected on the basis of our legitimate interest in fixing bugs and keeping the app working safely (GDPR Art. 6(1)(f)).</p>
+    <p><strong>Changing or withdrawing consent:</strong> open the app's Settings → Privacy settings at any time.</p>
+    <p><strong>Your rights:</strong> you have the right to access, rectify and erase your data, to restrict or object to processing, to data portability, to withdraw consent, and to lodge a complaint with your local supervisory authority. The app holds no name, email address or similar information, so the developer has no data that identifies you. For data processed by Google, contact us at the address below or use the methods described in Google's Privacy Policy.</p>
+    <p>Data may be processed on Google's servers, including servers outside the EEA.</p>
   </section>
 
   <section>
-    <h2>5. Disclaimer</h2>
+    <h2>5. Users in U.S. States (California and others)</h2>
+    <p>We do not sell personal information for money. However, we share the following information with Google for ad delivery and ad measurement, which may count as a "sale" or "sharing" (cross-context behavioral advertising) of personal information under some state laws such as the California Consumer Privacy Act (CCPA/CPRA):</p>
+    <ul>
+      <li>Identifiers (advertising ID, analytics app instance ID)</li>
+      <li>Internet or other network activity (app usage)</li>
+      <li>Approximate location (inferred from IP address)</li>
+    </ul>
+    <p><strong>Opting out:</strong> open the app's Settings → Privacy settings to opt out of the sale or sharing of your personal information. After you opt out, the app shows non-personalized ads and does not use analytics data for ad personalization. We will not discriminate against you for exercising your rights.</p>
+    <p>We do not sell or share your GPS location during rides (it is sent to GSI only to obtain altitude; see section 6).</p>
+  </section>
+
+  <section>
+    <h2>6. Location Data</h2>
+    <p>The app accesses device GPS to display speed, distance, and altitude and to record rides.</p>
+    <p><strong>No background location:</strong> the app uses location only while it is visible on the screen. It does not request background location access ("Allow all the time"). While the app is not visible (for example after you go to the home screen or switch to another app), ride recording is paused, and it resumes when you return to the app. Location access stops when the app is closed.</p>
+    <p><strong>Sending to GSI:</strong> during use (for example while riding or while altitude is displayed), the current latitude and longitude may be sent to the GSI Elevation API to improve altitude accuracy. Only coordinate data is transmitted; no personally identifiable information is included. If no network connection is available, altitude is derived from the device's GPS sensor.</p>
+    <p><strong>Storage on the device:</strong> location during a ride is saved on the device at regular intervals as part of the ride record. Saved location data is kept only on the device and is never sent to the developer's or any third party's servers. Deleting a ride on the log screen also deletes its location data. Uninstalling the app deletes all records on the device.</p>
+    <p><strong>Export and sharing:</strong> you can save or share ride records as CSV files or images. The CSV from the ride detail screen contains latitude and longitude during the ride. Share images contain no map, latitude, or longitude. Files you save or share are handled according to the storage location or service you choose.</p>
+  </section>
+
+  <section>
+    <h2>7. Disclaimer</h2>
     <p>Speed, distance, slope, and altitude values displayed by this app are estimates derived from GPS and device sensors. Accuracy is not guaranteed.</p>
     <p>The developer assumes no liability for any accidents, injuries, property damage, or other losses that occur during use of this app. Please ride safely and comply with all applicable laws. Operating a smartphone while riding may be prohibited by law in your jurisdiction.</p>
     <p>This app is provided "as is" without warranties of any kind, express or implied, including but not limited to fitness for a particular purpose or uninterrupted operation.</p>
   </section>
 
   <section>
-    <h2>6. Children's Privacy</h2>
+    <h2>8. Children's Privacy</h2>
     <p>This app is not directed at children under 13. If we become aware that we have inadvertently collected information from a child under 13, please contact us at the address below.</p>
   </section>
 
   <section>
-    <h2>7. Changes to This Policy</h2>
+    <h2>9. Changes to This Policy</h2>
     <p>We may update this policy at any time. Changes will be posted on this page with an updated date.</p>
   </section>
 
   <section>
-    <h2>8. Contact</h2>
+    <h2>10. Contact</h2>
     <p><a href="mailto:narukami.dev@gmail.com">narukami.dev@gmail.com</a></p>
   </section>
 
